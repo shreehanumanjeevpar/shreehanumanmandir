@@ -1,0 +1,830 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>श्री श्री हनुमान मंदिर | जीवपार, मऊ</title>
+<meta name="description" content="श्री श्री हनुमान मंदिर, ग्राम जीवपार, जिला मऊ, उत्तर प्रदेश। मंदिर निर्माण, धार्मिक गतिविधियां और वित्तीय पारदर्शिता।">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Arial, "Nirmala UI", sans-serif;
+    background: #fffaf1;
+    color: #382316;
+    line-height: 1.8;
+}
+
+header {
+    background: linear-gradient(120deg, #762b0c, #a94b13);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #ffe5b4;
+}
+
+nav {
+    background: #4b1e12;
+    padding: 12px 8px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px #0003;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 7px 10px;
+    margin: 2px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #c47727;
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 20px;
+    background: linear-gradient(135deg, #f8dfb0, #fff5df);
+}
+
+.hero img {
+    width: 100%;
+    max-width: 440px;
+    height: 350px;
+    object-fit: contain;
+    background: #f5dfbd;
+    border: 5px solid #d49a45;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #792f16;
+}
+
+.hero p {
+    max-width: 720px;
+    margin: 12px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #a84b1c;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 8px 5px;
+}
+
+.btn:hover {
+    background: #702b17;
+}
+
+section {
+    padding: 45px 18px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    color: #853b1c;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #eedbc0;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+.card h3 {
+    color: #8c3b1c;
+    margin-bottom: 10px;
+}
+
+.notice {
+    background: #fff0d5;
+    padding: 22px;
+    border-left: 5px solid #c47727;
+    border-radius: 8px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #e7c18b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ead8c2;
+    text-align: left;
+}
+
+th {
+    background: #f5e4c9;
+}
+
+.chalisa-box {
+    background: #fff4df;
+    border: 1px solid #e6c28e;
+    border-radius: 14px;
+    padding: 28px;
+    max-width: 850px;
+    margin: auto;
+    box-shadow: 0 3px 14px #0000000d;
+}
+
+.chalisa-box p {
+    margin: 8px 0;
+    text-align: center;
+    font-size: 17px;
+}
+
+.chalisa-box .heading {
+    color: #963d12;
+    font-weight: bold;
+    font-size: 21px;
+    margin: 22px 0 12px;
+}
+
+.chalisa-box .chaupai {
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #4b1e12;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer small {
+    color: #f1d4ad;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        padding: 8px 3px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 6px 7px;
+        margin: 1px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .hero img {
+        height: 260px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .chalisa-box {
+        padding: 16px 10px;
+    }
+
+    .chalisa-box p {
+        font-size: 15px;
+    }
+}
+
+/* चालीसा / स्तुति ड्रॉपडाउन मेन्यू */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown summary {
+    color: white;
+    text-decoration: none;
+    padding: 8px 13px;
+    border-radius: 22px;
+    font-size: 14px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.dropdown summary:hover,
+.dropdown[open] summary {
+    background: #a94a1b;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 210px;
+    background: #65200e;
+    border: 1px solid #d99a27;
+    border-radius: 10px;
+    padding: 8px;
+    z-index: 100;
+    box-shadow: 0 8px 20px #32140755;
+}
+
+.dropdown-menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 9px 12px;
+    border-radius: 7px;
+    white-space: nowrap;
+}
+
+.dropdown-menu a:hover {
+    background: #a94a1b;
+}
+
+@media(max-width:480px) {
+    .dropdown summary {
+        font-size: 12px;
+        padding: 7px 8px;
+    }
+
+    .dropdown-menu {
+        left: auto;
+        right: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>॥ श्री श्री हनुमान मंदिर ॥</h1>
+    <p>ग्राम – जीवपार, जिला – मऊ, उत्तर प्रदेश</p>
+    <p>श्रद्धा • एकता • सामूहिक सहयोग • पारदर्शिता</p>
+</header>
+
+<nav aria-label="मुख्य नेविगेशन">
+    <a href="index.html#home">होम</a>
+    <a href="index.html#about">परिचय</a>
+    <a href="index.html#construction">निर्माण</a>
+    <a href="index.html#committee">समिति</a>
+    <a href="index.html#accounts">आय-व्यय</a>
+    <a href="index.html#gallery">गैलरी</a>
+
+    <details class="dropdown">
+        <summary>चालीसा / स्तुति ▼</summary>
+        <div class="dropdown-menu">
+            <a href="chalisa.html">हनुमान चालीसा</a>
+            <a href="sundarkand.html">सुंदरकांड</a>
+            <a href="ram-stuti.html">राम स्तुति</a>
+            <a href="bajrang-baan.html">बजरंग बाण</a>
+        </div>
+    </details>
+</nav>
+
+<!-- HOME -->
+<div class="hero" id="home">
+
+    <img
+      src="https://commons.wikimedia.org/wiki/Special:FilePath/Hanuman_fetches_the_herb-bearing_mountain,_in_a_print_from_the_Ravi_Varma_Press,_1910%27s.jpg"
+      alt="रवि वर्मा प्रेस की हनुमान जी की तस्वीर"
+      onerror="this.alt='मुख्य तस्वीर लोड नहीं हो पाई';"
+    >
+
+    <h2>जय श्री राम 🚩 जय बजरंगबली</h2>
+
+    <p>
+        आपका अपना ग्राम मंदिर – श्री श्री हनुमान मंदिर।
+        यह मंदिर पूरे गाँव की सामूहिक आस्था, एकता और सहयोग का प्रतीक है।
+        इसका निर्माण सभी ग्रामीणों की सहभागिता एवं सामूहिक निर्णय से किया जाएगा।
+    </p>
+
+    <a href="#construction" class="btn">निर्माण की जानकारी</a>
+    <a href="#accounts" class="btn">वित्तीय पारदर्शिता</a>
+    <a href="#chalisa" class="btn">हनुमान चालीसा पढ़ें</a>
+
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2 class="section-title">मंदिर का परिचय</h2>
+
+    <div class="card">
+        <h3>हमारा संकल्प</h3>
+
+        <p>
+            ग्राम जीवपार में श्री श्री हनुमान मंदिर का निर्माण
+            सामूहिक सहयोग, श्रमदान और आपसी एकता से किया जा रहा है।
+        </p>
+
+        <p>
+            मंदिर किसी व्यक्ति विशेष का नहीं, बल्कि पूरे गाँव का है।
+            मंदिर से संबंधित महत्वपूर्ण निर्णय ग्रामीणों की सहमति
+            एवं सामूहिक विचार-विमर्श से लिए जाएंगे।
+        </p>
+    </div>
+
+</section>
+
+<!-- CONSTRUCTION -->
+<section id="construction">
+
+    <h2 class="section-title">मंदिर निर्माण योजना</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🏛 मंदिर निर्माण</h3>
+            <p>मंदिर का आकार, चबूतरा, शिखर एवं डिजाइन से संबंधित कार्य।</p>
+        </div>
+
+        <div class="card">
+            <h3>🙏 धार्मिक व्यवस्था</h3>
+            <p>मूर्ति स्थापना, पूजा सामग्री एवं धार्मिक गतिविधियों की व्यवस्था।</p>
+        </div>
+
+        <div class="card">
+            <h3>🤝 सामूहिक श्रमदान</h3>
+            <p>सभी ग्रामीणों की भागीदारी एवं सामूहिक सहयोग।</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 निर्माण प्रारंभ</h3>
+            <p>होली के अवसर पर निर्माण कार्य प्रारंभ करने का प्रस्ताव।</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COMMITTEE -->
+<section id="committee">
+
+    <h2 class="section-title">मंदिर निर्माण समिति</h2>
+
+    <div class="notice">
+        मंदिर निर्माण एवं प्रबंधन के लिए गठित समिति
+        सामूहिक निर्णय के आधार पर कार्य करेगी।
+        समिति के सदस्यों एवं जिम्मेदारियों का विवरण
+        आवश्यकता अनुसार यहाँ प्रकाशित किया जाएगा।
+    </div>
+
+</section>
+
+<!-- ACCOUNTS -->
+<section id="accounts">
+
+    <h2 class="section-title">वित्तीय पारदर्शिता</h2>
+
+    <div class="notice">
+
+        <strong>हमारा सिद्धांत – पूर्ण पारदर्शिता</strong>
+
+        <p>
+            मंदिर से संबंधित सभी वित्तीय लेन-देन का रिकॉर्ड रखा जाएगा।
+            प्रत्येक महीने आय-व्यय का विवरण एवं बैंक स्टेटमेंट
+            सार्वजनिक रूप से उपलब्ध कराया जाएगा।
+        </p>
+
+    </div>
+
+    <br>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📊 मासिक आय-व्यय</h3>
+            <p>प्रत्येक महीने की वित्तीय रिपोर्ट यहाँ प्रकाशित होगी।</p>
+        </div>
+
+        <div class="card">
+            <h3>🏦 बैंक स्टेटमेंट</h3>
+            <p>मासिक बैंक स्टेटमेंट यहाँ उपलब्ध कराया जाएगा।</p>
+        </div>
+
+    </div>
+
+    <br>
+
+    <h3>मासिक वित्तीय रिपोर्ट</h3>
+
+    <table>
+        <tr>
+            <th>माह / वर्ष</th>
+            <th>रिपोर्ट</th>
+        </tr>
+        <tr>
+            <td>रिपोर्ट उपलब्ध होने पर अपडेट किया जाएगा</td>
+            <td>प्रकाशित होने की प्रतीक्षा में</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <h3>बैंक स्टेटमेंट</h3>
+
+    <table>
+        <tr>
+            <th>माह / वर्ष</th>
+            <th>स्टेटमेंट</th>
+        </tr>
+        <tr>
+            <td>स्टेटमेंट उपलब्ध होने पर अपडेट किया जाएगा</td>
+            <td>प्रकाशित होने की प्रतीक्षा में</td>
+        </tr>
+    </table>
+
+    <p style="margin-top:15px">
+        <small>
+            नोट: प्रकाशित दस्तावेजों में बैंक खाता संख्या,
+            व्यक्तिगत विवरण एवं अन्य संवेदनशील जानकारी छिपाकर
+            ही साझा की जाएगी।
+        </small>
+    </p>
+
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+
+    <h2 class="section-title">मंदिर निर्माण की तस्वीरें</h2>
+
+    <div class="gallery">
+
+        <div class="card">
+            <p>📷 निर्माण की तस्वीर 1</p>
+        </div>
+
+        <div class="card">
+            <p>📷 निर्माण की तस्वीर 2</p>
+        </div>
+
+        <div class="card">
+            <p>📷 निर्माण की तस्वीर 3</p>
+        </div>
+
+    </div>
+
+    <p style="text-align:center; margin-top:15px">
+        <small>वास्तविक निर्माण तस्वीरें यहाँ जोड़ी जाएंगी।</small>
+    </p>
+
+</section>
+
+<!-- HANUMAN CHALISA -->
+<section id="chalisa">
+
+    <h2 class="section-title">॥ श्री हनुमान चालीसा ॥</h2>
+
+    <div class="chalisa-box">
+
+        <p class="heading">दोहा</p>
+
+        <p>
+            श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+            बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
+        </p>
+
+        <p>
+            बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।
+            बल बुद्धि विद्या देहु मोहिं, हरहु कलेस बिकार॥
+        </p>
+
+        <p class="heading">चौपाई</p>
+
+        <p class="chaupai">
+            जय हनुमान ज्ञान गुन सागर।
+            जय कपीस तिहुँ लोक उजागर॥
+        </p>
+
+        <p class="chaupai">
+            राम दूत अतुलित बल धामा।
+            अंजनि-पुत्र पवनसुत नामा॥
+        </p>
+
+        <p class="chaupai">
+            महाबीर बिक्रम बजरंगी।
+            कुमति निवार सुमति के संगी॥
+        </p>
+
+        <p class="chaupai">
+            कंचन बरन बिराज सुबेसा।
+            कानन कुण्डल कुंचित केसा॥
+        </p>
+
+        <p class="chaupai">
+            हाथ बज्र औ ध्वजा बिराजै।
+            काँधे मूँज जनेऊ साजै॥
+        </p>
+
+        <p class="chaupai">
+            शंकर सुवन केसरी नंदन।
+            तेज प्रताप महा जग वंदन॥
+        </p>
+
+        <p class="chaupai">
+            विद्यावान गुनी अति चातुर।
+            राम काज करिबे को आतुर॥
+        </p>
+
+        <p class="chaupai">
+            प्रभु चरित्र सुनिबे को रसिया।
+            राम लखन सीता मन बसिया॥
+        </p>
+
+        <p class="chaupai">
+            सूक्ष्म रूप धरि सियहिं दिखावा।
+            बिकट रूप धरि लंक जरावा॥
+        </p>
+
+        <p class="chaupai">
+            भीम रूप धरि असुर सँहारे।
+            रामचंद्र के काज सँवारे॥
+        </p>
+
+        <p class="chaupai">
+            लाय सजीवन लखन जियाये।
+            श्रीरघुबीर हरषि उर लाये॥
+        </p>
+
+        <p class="chaupai">
+            रघुपति कीन्ही बहुत बड़ाई।
+            तुम मम प्रिय भरतहि सम भाई॥
+        </p>
+
+        <p class="chaupai">
+            सहस बदन तुम्हरो जस गावैं।
+            अस कहि श्रीपति कंठ लगावैं॥
+        </p>
+
+        <p class="chaupai">
+            सनकादिक ब्रह्मादि मुनीसा।
+            नारद सारद सहित अहीसा॥
+        </p>
+
+        <p class="chaupai">
+            जम कुबेर दिगपाल जहाँ ते।
+            कवि कोविद कहि सके कहाँ ते॥
+        </p>
+
+        <p class="chaupai">
+            तुम उपकार सुग्रीवहिं कीन्हा।
+            राम मिलाय राज पद दीन्हा॥
+        </p>
+
+        <p class="chaupai">
+            तुम्हरो मंत्र विभीषण माना।
+            लंकेश्वर भए सब जग जाना॥
+        </p>
+
+        <p class="chaupai">
+            जुग सहस्र जोजन पर भानू।
+            लील्यो ताहि मधुर फल जानू॥
+        </p>
+
+        <p class="chaupai">
+            प्रभु मुद्रिका मेलि मुख माहीं।
+            जलधि लाँघि गये अचरज नाहीं॥
+        </p>
+
+        <p class="chaupai">
+            दुर्गम काज जगत के जेते।
+            सुगम अनुग्रह तुम्हरे तेते॥
+        </p>
+
+        <p class="chaupai">
+            राम दुआरे तुम रखवारे।
+            होत न आज्ञा बिनु पैसारे॥
+        </p>
+
+        <p class="chaupai">
+            सब सुख लहै तुम्हारी सरना।
+            तुम रक्षक काहू को डरना॥
+        </p>
+
+        <p class="chaupai">
+            आपन तेज सम्हारो आपै।
+            तीनों लोक हाँक तें काँपै॥
+        </p>
+
+        <p class="chaupai">
+            भूत पिशाच निकट नहिं आवै।
+            महाबीर जब नाम सुनावै॥
+        </p>
+
+        <p class="chaupai">
+            नासै रोग हरै सब पीरा।
+            जपत निरंतर हनुमत बीरा॥
+        </p>
+
+        <p class="chaupai">
+            संकट तें हनुमान छुड़ावै।
+            मन क्रम वचन ध्यान जो लावै॥
+        </p>
+
+        <p class="chaupai">
+            सब पर राम तपस्वी राजा।
+            तिनके काज सकल तुम साजा॥
+        </p>
+
+        <p class="chaupai">
+            और मनोरथ जो कोई लावै।
+            सोइ अमित जीवन फल पावै॥
+        </p>
+
+        <p class="chaupai">
+            चारों जुग परताप तुम्हारा।
+            है परसिद्ध जगत उजियारा॥
+        </p>
+
+        <p class="chaupai">
+            साधु संत के तुम रखवारे।
+            असुर निकंदन राम दुलारे॥
+        </p>
+
+        <p class="chaupai">
+            अष्ट सिद्धि नौ निधि के दाता।
+            अस बर दीन जानकी माता॥
+        </p>
+
+        <p class="chaupai">
+            राम रसायन तुम्हरे पासा।
+            सदा रहो रघुपति के दासा॥
+        </p>
+
+        <p class="chaupai">
+            तुम्हरे भजन राम को पावै।
+            जनम जनम के दुख बिसरावै॥
+        </p>
+
+        <p class="chaupai">
+            अंतकाल रघुबर पुर जाई।
+            जहाँ जन्म हरिभक्त कहाई॥
+        </p>
+
+        <p class="chaupai">
+            और देवता चित्त न धरई।
+            हनुमत सेइ सर्व सुख करई॥
+        </p>
+
+        <p class="chaupai">
+            संकट कटै मिटै सब पीरा।
+            जो सुमिरै हनुमत बलबीरा॥
+        </p>
+
+        <p class="chaupai">
+            जय जय जय हनुमान गोसाईं।
+            कृपा करहु गुरुदेव की नाईं॥
+        </p>
+
+        <p class="chaupai">
+            जो सत बार पाठ कर कोई।
+            छूटहि बंदि महा सुख होई॥
+        </p>
+
+        <p class="chaupai">
+            जो यह पढ़ै हनुमान चालीसा।
+            होय सिद्धि साखी गौरीसा॥
+        </p>
+
+        <p class="chaupai">
+            तुलसीदास सदा हरि चेरा।
+            कीजै नाथ हृदय महँ डेरा॥
+        </p>
+
+        <p class="heading">दोहा</p>
+
+        <p>
+            पवनतनय संकट हरन, मंगल मूरति रूप।
+            राम लखन सीता सहित, हृदय बसहु सुर भूप॥
+        </p>
+
+        <p class="heading">॥ जय श्री राम ॥ जय बजरंगबली ॥</p>
+
+    </div>
+
+</section>
+
+<!-- COMMITMENT -->
+<section>
+
+    <h2 class="section-title">हमारी विशेष प्रतिबद्धता</h2>
+
+    <div class="notice">
+
+        <ul style="padding-left:22px">
+
+            <li>किसी भी दानदाता का नाम सार्वजनिक रूप से प्रदर्शित नहीं होगा।</li>
+
+            <li>किसी व्यक्ति विशेष को व्यक्तिगत श्रेय नहीं दिया जाएगा।</li>
+
+            <li>सभी वित्तीय विवरण पारदर्शी रूप से उपलब्ध कराए जाएंगे।</li>
+
+            <li>प्रत्येक महीने वेबसाइट पर जानकारी अपडेट की जाएगी।</li>
+
+            <li>सभी महत्वपूर्ण निर्णय सामूहिक सहमति से लिए जाएंगे।</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>॥ श्री श्री हनुमान मंदिर ॥</h3>
+
+    <p>एक मंदिर • एक गाँव • सामूहिक सहयोग</p>
+
+    <p>ग्राम – जीवपार, जिला – मऊ, उत्तर प्रदेश</p>
+
+    <hr style="margin:18px 0; border-color:#a77b5e">
+
+    <p>वेबसाइट एवं तकनीकी सहयोग: वैभव राय</p>
+
+    <p>
+        <small>
+            वेबसाइट का निर्माण एवं रखरखाव व्यय
+            वैभव राय द्वारा वहन किया जाएगा।
+        </small>
+    </p>
+
+    <p>
+        © <span id="year"></span> श्री श्री हनुमान मंदिर।
+        सर्वाधिकार सुरक्षित।
+    </p>
+
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
