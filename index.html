@@ -315,6 +315,76 @@ footer small {
         right: 0;
     }
 }
+
+/* धार्मिक पाठ एवं स्तुति सेक्शन */
+.religious-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.religious-card {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #65200e;
+    background: #fff;
+    border: 1px solid #e8c78e;
+    border-radius: 16px;
+    padding: 25px 15px;
+    box-shadow: 0 5px 18px #65300d12;
+    transition: 0.25s;
+}
+
+.religious-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px #65300d25;
+    border-color: #d99a27;
+}
+
+.religious-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.religious-card h3 {
+    color: #923b16;
+    margin-bottom: 7px;
+}
+
+.religious-card p {
+    color: #765e4c;
+    font-size: 14px;
+}
+
+.religious-card span {
+    display: inline-block;
+    margin-top: 12px;
+    color: #a83b12;
+    font-weight: bold;
+}
+
+@media(max-width:760px) {
+    .religious-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:420px) {
+    .religious-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .religious-card {
+        padding: 18px 8px;
+    }
+
+    .religious-icon {
+        font-size: 34px;
+    }
+}
+
 </style>
 </head>
 
@@ -327,12 +397,7 @@ footer small {
 </header>
 
 <nav aria-label="मुख्य नेविगेशन">
-    <a href="index.html#home">होम</a>
-    <a href="index.html#about">परिचय</a>
-    <a href="index.html#construction">निर्माण</a>
-    <a href="index.html#committee">समिति</a>
-    <a href="index.html#accounts">आय-व्यय</a>
-    <a href="index.html#gallery">गैलरी</a>
+    <a href="#home">होम</a><a href="#about">परिचय</a><a href="#religious">धार्मिक पाठ</a><a href="#construction">निर्माण</a><a href="#committee">समिति</a><a href="#accounts">आय-व्यय</a><a href="#gallery">गैलरी</a>
 
     <details class="dropdown">
         <summary>चालीसा / स्तुति ▼</summary>
@@ -369,6 +434,49 @@ footer small {
 </div>
 
 <!-- ABOUT -->
+
+<section id="religious">
+
+    <h2 class="section-title">धार्मिक पाठ एवं स्तुति</h2>
+
+    <p class="section-sub">
+        श्रीराम एवं हनुमान जी की भक्ति से जुड़े पवित्र पाठ यहाँ पढ़ें।
+    </p>
+
+    <div class="religious-grid">
+
+        <a href="chalisa.html" class="religious-card">
+            <div class="religious-icon">🙏</div>
+            <h3>हनुमान चालीसा</h3>
+            <p>गोस्वामी तुलसीदास जी द्वारा रचित पावन स्तुति।</p>
+            <span>पाठ पढ़ें →</span>
+        </a>
+
+        <a href="sundarkand.html" class="religious-card">
+            <div class="religious-icon">🚩</div>
+            <h3>सुंदरकांड</h3>
+            <p>श्रीरामचरितमानस का पवित्र सुंदरकांड।</p>
+            <span>पाठ पढ़ें →</span>
+        </a>
+
+        <a href="ram-stuti.html" class="religious-card">
+            <div class="religious-icon">🌺</div>
+            <h3>श्रीराम स्तुति</h3>
+            <p>श्रीरामचन्द्र कृपालु भजु मन।</p>
+            <span>पाठ पढ़ें →</span>
+        </a>
+
+        <a href="bajrang-baan.html" class="religious-card">
+            <div class="religious-icon">🔱</div>
+            <h3>बजरंग बाण</h3>
+            <p>श्री हनुमान जी की भक्तिपूर्ण स्तुति।</p>
+            <span>पाठ पढ़ें →</span>
+        </a>
+
+    </div>
+
+</section>
+
 <section id="about">
 
     <h2 class="section-title">मंदिर का परिचय</h2>
@@ -809,8 +917,7 @@ footer small {
 
     <p>
         <small>
-            वेबसाइट का निर्माण एवं रखरखाव व्यय
-            वैभव राय द्वारा वहन किया जाएगा।
+            
         </small>
     </p>
 
