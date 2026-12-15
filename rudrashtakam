@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>रुद्राष्टकम् | श्री श्री भगवान दरबार</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Noto Serif Devanagari", "Mangal", serif; background: #fff8e9; color: #4b2b12; line-height: 1.9; }
+    header { text-align: center; padding: 24px 16px; color: #fff8e9; background: linear-gradient(135deg, #a84308, #e87916); }
+    header h1 { margin: 0 0 6px; font-size: clamp(1.5rem, 4vw, 2.2rem); }
+    header p { margin: 0; }
+    nav { background: #7d2e08; padding: 12px; text-align: center; }
+    nav a { color: #fff; text-decoration: none; font-weight: 600; }
+    main { max-width: 850px; margin: 28px auto; padding: 0 16px; }
+    .stuti { background: #fff; border: 1px solid #e8c98e; border-radius: 14px; padding: 24px clamp(16px, 4vw, 36px); box-shadow: 0 4px 18px #6b3a1112; text-align: center; }
+    h2 { color: #a84308; margin: 0 0 18px; }
+    .verse { margin: 0 0 22px; padding-bottom: 14px; border-bottom: 1px solid #f0e2c9; font-size: clamp(1rem, 2.5vw, 1.2rem); }
+    .verse:last-child { border-bottom: 0; margin-bottom: 0; }
+    .back { display: inline-block; margin: 22px 0; padding: 9px 18px; border-radius: 24px; background: #a84308; color: white; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>॥ श्री श्री भगवान दरबार ॥</h1>
+    <p>ग्राम – जीवपार, जिला – मऊ, उत्तर प्रदेश</p>
+  </header>
+  <nav><a href="index.html">मुख्य पृष्ठ पर वापस जाएँ</a></nav>
+  <main>
+    <section class="stuti">
+      <h2>॥ रुद्राष्टकम् ॥</h2>
+      <p>नमामीशमीशान निर्वाणरूपं, विभुं व्यापकं ब्रह्मवेदस्वरूपम् ।</p>
+      <p>निजं निर्गुणं निर्विकल्पं निरीहं, चिदाकाशमाकाशवासं भजेहम् ॥1॥</p>
+      <p>निराकारमोङ्करमूलं तुरीयं, गिराज्ञानगोतीतमीशं गिरीशम् ।</p>
+      <p>करालं महाकालकालं कृपालं, गुणागारसंसारपारं नतोहम् ॥2॥</p>
+      <p>तुषाराद्रिसंकाशगौरं गभिरं, मनोभूतकोटिप्रभाश्री शरीरम् ।</p>
+      <p>स्फुरन्मौलिकल्लोलिनी चारुगङ्गा, लसद्भालबालेन्दु कण्ठे भुजङ्गा ॥3॥</p>
+      <p>चलत्कुण्डलं भ्रूसुनेत्रं विशालं, प्रसन्नाननं नीलकण्ठं दयालम् ।</p>
+      <p>मृगाधीशचर्माम्बरं मुण्डमालं, प्रियं शङ्करं सर्वनाथं भजामि ॥4॥</p>
+      <p>प्रचण्डं प्रकृष्टं प्रगल्भं परेशं, अखण्डं अजं भानुकोटिप्रकाशं ।</p>
+      <p>त्र्यःशूलनिर्मूलनं शूलपाणिं, भजेहं भवानीपतिं भावगम्यम् ॥5॥</p>
+      <p>कलातीतकल्याण कल्पान्तकारी, सदा सज्जनानन्ददाता पुरारी ।</p>
+      <p>चिदानन्दसंदोह मोहापहारी, प्रसीद प्रसीद प्रभो मन्मथारी ॥6॥</p>
+      <p>न यावद् उमानाथपादारविन्दं, भजन्तीह लोके परे वा नराणाम् ।</p>
+      <p>न तावत्सुखं शान्ति सन्तापनाशं, प्रसीद प्रभो सर्वभूताधिवासं ॥7॥</p>
+      <p>न जानामि योगं जपं नैव पूजां, नतोहं सदा सर्वदा शम्भुतुभ्यम् ।</p>
+      <p>जराजन्मदुःखौघ तातप्यमानं, प्रभो पाहि आपन्नमामीश शंभो ॥8॥</p>
+    </section>
+    <div style="text-align:center"><a class="back" href="index.html">मुख्य पृष्ठ पर वापस जाएँ</a></div>
+  </main>
+</body>
+</html>
